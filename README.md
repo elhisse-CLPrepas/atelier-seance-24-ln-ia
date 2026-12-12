@@ -63,3 +63,9 @@ Les cinq affiches LN-IA Design V2 sont incluses dans public/assets/affiches/ et 
 Ce dossier possède son dépôt Git autonome. L’adresse cible est `https://github.com/elhisse-CLPrepas/atelier-seance-24-ln-ia.git`. La configuration locale de cette adresse ne constitue pas une publication ; tout push, PR ou déploiement reste soumis à un périmètre distant séparé.
 
 Les sources, le verrou npm, les ressources pédagogiques et les références sont versionnés. Les dépendances `node_modules/` et la sortie générée `dist/` sont exclues. Après clonage, lancez `npm ci`, `npm run build` puis `npm run check` avant d’ouvrir `COMMENCER-ICI.html` ou `dist/ouvrir-sans-installation.html`. Sous PowerShell, utilisez `npm.cmd` si la politique d’exécution bloque `npm.ps1`.
+
+## Publication GitHub Pages
+
+Adresse du site : https://elhisse-clprepas.github.io/atelier-seance-24-ln-ia/
+
+Le workflow `.github/workflows/deploy-pages.yml` installe les dépendances verrouillées avec Node.js 24, exécute `npm run build` et `npm run check`, puis publie uniquement `dist/` avec GitHub Pages. Il se déclenche à chaque push sur `main` ou manuellement dans GitHub Actions. Les chemins relatifs Vite permettent la publication sous le chemin du dépôt. Le déploiement initial a été autorisé par le pilote ; les contributions et modifications distantes ultérieures restent soumises à leur propre périmètre.
