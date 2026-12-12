@@ -1,0 +1,12 @@
+flowchart TD
+    A["Cadrer et lire"] --> B["Planifier et valider le périmètre"]
+    B --> C["Produire un changement limité"]
+    C --> D{"Contrôle conforme ?"}
+    D -- "Écart observé" --> E["Corriger et refaire le test"]
+    E --> D
+    D -- "Oui" --> F["Relire tout l’index"]
+    F --> G{"Commit autorisé ?"}
+    G -- "Autorisé" --> H["Créer et relire le commit"]
+    G -- "À différer" --> I["Documenter et produire la preuve"]
+    H --> I
+    I --> J["Décision pédagogique"]

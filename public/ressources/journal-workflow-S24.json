@@ -1,0 +1,154 @@
+{
+  "contexte": "Cas fictif S24 dérivé de la copie pédagogique S23",
+  "gitVersion": "git version 2.56.1",
+  "branche": "docs/guide-demarrage",
+  "mauvais": "href=\"guide-demarrage.html\"",
+  "corrige": "href=\"guides/demarrage.html\"",
+  "avant": "OK · index.html → assets/theme.css\nABSENT · index.html → guide-demarrage.html\nOK · guides/demarrage.html → ../assets/theme.css\nOK · guides/demarrage.html → ../index.html\n1 lien local en échec",
+  "apres": "OK · index.html → assets/theme.css\nOK · index.html → guides/demarrage.html\nOK · guides/demarrage.html → ../assets/theme.css\nOK · guides/demarrage.html → ../index.html\n0 liens locaux en échec",
+  "diff": "diff --git a/index.html b/index.html\nindex 1a3597a..ef8a37a 100644\n--- a/index.html\n+++ b/index.html\n@@ -10,6 +10,6 @@\n   <p>LN-IA · Cas fictif · Module 06</p>\n   <h1>Mini-site V2</h1>\n   <p>Le parcours S23 a documenté l’ouverture du mini-site. En S24, ouvrez le guide de démarrage puis vérifiez la navigation.</p>\n-  <p><a href=\"guide-demarrage.html\">Consulter le guide de démarrage</a></p>\n+  <p><a href=\"guides/demarrage.html\">Consulter le guide de démarrage</a></p>\n </main></body>\n </html>",
+  "index": "diff --git a/index.html b/index.html\nindex 1a3597a..ef8a37a 100644\n--- a/index.html\n+++ b/index.html\n@@ -10,6 +10,6 @@\n   <p>LN-IA · Cas fictif · Module 06</p>\n   <h1>Mini-site V2</h1>\n   <p>Le parcours S23 a documenté l’ouverture du mini-site. En S24, ouvrez le guide de démarrage puis vérifiez la navigation.</p>\n-  <p><a href=\"guide-demarrage.html\">Consulter le guide de démarrage</a></p>\n+  <p><a href=\"guides/demarrage.html\">Consulter le guide de démarrage</a></p>\n </main></body>\n </html>",
+  "message": "Corriger le lien du guide de démarrage",
+  "commit": "60fde9d",
+  "historique": "60fde9d (HEAD -> docs/guide-demarrage) Corriger le lien du guide de démarrage\ndc43245 (main) Préparer la copie fictive S24",
+  "statut": "## docs/guide-demarrage",
+  "traces": [
+    {
+      "commande": "git --version",
+      "code": 0,
+      "sortie": "git version 2.56.1"
+    },
+    {
+      "commande": "git init --initial-branch=main --template=",
+      "code": 0,
+      "sortie": "Initialized empty Git repository in <copie-pedagogique>/.git/"
+    },
+    {
+      "commande": "git config --local user.name Démo LN-IA",
+      "code": 0,
+      "sortie": ""
+    },
+    {
+      "commande": "git config --local user.email demo-ln-ia@example.invalid",
+      "code": 0,
+      "sortie": ""
+    },
+    {
+      "commande": "git config --local core.autocrlf false",
+      "code": 0,
+      "sortie": ""
+    },
+    {
+      "commande": "git add -- .gitignore README.md index.html assets/theme.css guides/demarrage.html",
+      "code": 0,
+      "sortie": ""
+    },
+    {
+      "commande": "git commit -m Préparer la copie fictive S24",
+      "code": 0,
+      "sortie": "[main (root-commit) dc43245] Préparer la copie fictive S24\n 5 files changed, 52 insertions(+)\n create mode 100644 .gitignore\n create mode 100644 README.md\n create mode 100644 assets/theme.css\n create mode 100644 guides/demarrage.html\n create mode 100644 index.html"
+    },
+    {
+      "commande": "git status --short",
+      "code": 0,
+      "sortie": ""
+    },
+    {
+      "commande": "git diff --cached",
+      "code": 0,
+      "sortie": ""
+    },
+    {
+      "commande": "git rev-parse --show-toplevel",
+      "code": 0,
+      "sortie": "<copie-pedagogique>"
+    },
+    {
+      "commande": "git check-ignore -v -- .env node_modules/exemple",
+      "code": 0,
+      "sortie": ".gitignore:1:.env\t.env\n.gitignore:5:node_modules/\tnode_modules/exemple"
+    },
+    {
+      "commande": "git switch -c docs/guide-demarrage",
+      "code": 0,
+      "sortie": ""
+    },
+    {
+      "commande": "node verifier-liens.mjs <copie-pedagogique>",
+      "code": 1,
+      "sortie": "OK · index.html → assets/theme.css\nABSENT · index.html → guide-demarrage.html\nOK · guides/demarrage.html → ../assets/theme.css\nOK · guides/demarrage.html → ../index.html\n1 lien local en échec"
+    },
+    {
+      "commande": "node verifier-liens.mjs <copie-pedagogique>",
+      "code": 0,
+      "sortie": "OK · index.html → assets/theme.css\nOK · index.html → guides/demarrage.html\nOK · guides/demarrage.html → ../assets/theme.css\nOK · guides/demarrage.html → ../index.html\n0 liens locaux en échec"
+    },
+    {
+      "commande": "git status --short",
+      "code": 0,
+      "sortie": " M index.html"
+    },
+    {
+      "commande": "git diff -- index.html",
+      "code": 0,
+      "sortie": "diff --git a/index.html b/index.html\nindex 1a3597a..ef8a37a 100644\n--- a/index.html\n+++ b/index.html\n@@ -10,6 +10,6 @@\n   <p>LN-IA · Cas fictif · Module 06</p>\n   <h1>Mini-site V2</h1>\n   <p>Le parcours S23 a documenté l’ouverture du mini-site. En S24, ouvrez le guide de démarrage puis vérifiez la navigation.</p>\n-  <p><a href=\"guide-demarrage.html\">Consulter le guide de démarrage</a></p>\n+  <p><a href=\"guides/demarrage.html\">Consulter le guide de démarrage</a></p>\n </main></body>\n </html>"
+    },
+    {
+      "commande": "git diff --check",
+      "code": 0,
+      "sortie": ""
+    },
+    {
+      "commande": "git add -- index.html",
+      "code": 0,
+      "sortie": ""
+    },
+    {
+      "commande": "git diff --cached --name-only",
+      "code": 0,
+      "sortie": "index.html"
+    },
+    {
+      "commande": "git diff --cached",
+      "code": 0,
+      "sortie": "diff --git a/index.html b/index.html\nindex 1a3597a..ef8a37a 100644\n--- a/index.html\n+++ b/index.html\n@@ -10,6 +10,6 @@\n   <p>LN-IA · Cas fictif · Module 06</p>\n   <h1>Mini-site V2</h1>\n   <p>Le parcours S23 a documenté l’ouverture du mini-site. En S24, ouvrez le guide de démarrage puis vérifiez la navigation.</p>\n-  <p><a href=\"guide-demarrage.html\">Consulter le guide de démarrage</a></p>\n+  <p><a href=\"guides/demarrage.html\">Consulter le guide de démarrage</a></p>\n </main></body>\n </html>"
+    },
+    {
+      "commande": "git diff --cached --check",
+      "code": 0,
+      "sortie": ""
+    },
+    {
+      "commande": "git commit -m Corriger le lien du guide de démarrage",
+      "code": 0,
+      "sortie": "[docs/guide-demarrage 60fde9d] Corriger le lien du guide de démarrage\n 1 file changed, 1 insertion(+), 1 deletion(-)"
+    },
+    {
+      "commande": "git rev-parse --short HEAD",
+      "code": 0,
+      "sortie": "60fde9d"
+    },
+    {
+      "commande": "git show --format= --name-only HEAD",
+      "code": 0,
+      "sortie": "index.html"
+    },
+    {
+      "commande": "git log --oneline --decorate -n 2",
+      "code": 0,
+      "sortie": "60fde9d (HEAD -> docs/guide-demarrage) Corriger le lien du guide de démarrage\ndc43245 (main) Préparer la copie fictive S24"
+    },
+    {
+      "commande": "git status --short --branch",
+      "code": 0,
+      "sortie": "## docs/guide-demarrage"
+    },
+    {
+      "commande": "git remote -v",
+      "code": 0,
+      "sortie": ""
+    }
+  ],
+  "distant": "NON RÉALISÉ · aucun remote configuré",
+  "controle": "Repérer le lien absent, corriger un chemin, retester et vérifier un commit limité à index.html."
+}

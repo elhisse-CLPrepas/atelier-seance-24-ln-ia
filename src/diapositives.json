@@ -1,0 +1,604 @@
+[
+  {
+    "titre": "Produire, contrôler et prouver",
+    "phase": "Ouverture",
+    "temps": "00–02 min",
+    "intro": "Lundi 14 décembre 2026 · Challenge 100 Jours · Module 06",
+    "affiche": null,
+    "points": [
+      [
+        "Mission",
+        "Rendre un changement vérifiable puis transmettre le projet"
+      ],
+      [
+        "Durée",
+        "90 minutes de socle et 30 minutes d’approfondissement"
+      ],
+      [
+        "Pilotage",
+        "Prof. Abderrahman EL HISSE · LAB-NUMÉRIQUE-IA"
+      ]
+    ],
+    "action": "Choisissez un résultat que vous pourrez montrer.",
+    "notes": [
+      "Ouvrir avec le lien entre une action, un résultat et une preuve.",
+      "Présenter la copie fictive et les quatre pièces de sortie."
+    ],
+    "source": "Support formateur S24 · Intention"
+  },
+  {
+    "titre": "Relier les preuves de S21 à S24",
+    "phase": "Ouverture",
+    "temps": "02–06 min",
+    "intro": "Le même projet change de niveau de maîtrise à chaque séance",
+    "affiche": "module-06",
+    "points": [
+      [
+        "S21 · Organiser",
+        "Racine, inventaire, nommage et preuve 21"
+      ],
+      [
+        "S22 · Piloter",
+        "Modification limitée, test, index et preuve 22"
+      ],
+      [
+        "S23 · Versionner",
+        "Commit lisible, historique et preuve 23"
+      ],
+      [
+        "S24 · Transmettre",
+        "Workflow testé, README et preuve globale"
+      ]
+    ],
+    "action": "Relevez le livrable qui montre votre progression.",
+    "notes": [
+      "Demander une preuve ou une référence disponible pour chaque étape.",
+      "Montrer que la matrice globale relie les traces, même si une pièce est encore à compléter."
+    ],
+    "source": "Application interactive Module 06 · Parcours et support S24"
+  },
+  {
+    "titre": "Préparer les quatre pièces de sortie",
+    "phase": "Ouverture",
+    "temps": "06–10 min",
+    "intro": "Les chemins séparent la méthode et les preuves",
+    "affiche": null,
+    "points": [
+      [
+        "Workflow V1",
+        "06-workflows/workflow-production-v1.md"
+      ],
+      [
+        "README du projet",
+        "06-workflows/README-projet.md"
+      ],
+      [
+        "Preuve 24",
+        "07-portfolio/preuve-24-documentation.md"
+      ],
+      [
+        "Preuve globale",
+        "07-portfolio/preuves-module-06.md"
+      ]
+    ],
+    "action": "Localisez ces deux dossiers dans votre copie.",
+    "notes": [
+      "Montrer les modèles vierges du kit et les exports de la rubrique Portfolio.",
+      "Préciser que README-projet.md sert à transmettre le projet et peut renvoyer vers le README racine."
+    ],
+    "source": "Fiche candidat S24 · Livrables"
+  },
+  {
+    "titre": "Cadrer un changement faisable en trente minutes",
+    "phase": "Workflow V1",
+    "temps": "10–14 min",
+    "intro": "Commencez par une difficulté observable",
+    "affiche": null,
+    "points": [
+      [
+        "Besoin",
+        "Un lecteur perd le chemin du guide de démarrage"
+      ],
+      [
+        "Fichier autorisé",
+        "index.html"
+      ],
+      [
+        "Attendu",
+        "Le lien ouvre guides/demarrage.html"
+      ]
+    ],
+    "action": "Écrivez votre besoin, les chemins autorisés et le test attendu.",
+    "notes": [
+      "Le cas fictif est une proposition de travail. Un projet réel peut reprendre un changement de documentation ou de lien.",
+      "Faire dire quels fichiers doivent rester en place et quelle décision peut arrêter le travail."
+    ],
+    "source": "Support formateur S24 · Changement-test recommandé"
+  },
+  {
+    "titre": "Préparer l’entrée, la sortie et le contrôle",
+    "phase": "Workflow V1",
+    "temps": "14–19 min",
+    "intro": "Chaque étape doit laisser une trace vérifiable",
+    "affiche": null,
+    "points": [
+      [
+        "Entrée",
+        "État initial, périmètre et information disponible"
+      ],
+      [
+        "Action et sortie",
+        "Édition précise et artefact cible"
+      ],
+      [
+        "Contrôle",
+        "Comparer ce qui était attendu avec ce qui a été observé"
+      ]
+    ],
+    "action": "Formulez le contrôle avant la modification.",
+    "notes": [
+      "Faire préciser qui agit, qui relit, qui valide et où Git conserve l’historique.",
+      "Demander quelle trace permet à un binôme de répéter l’essai."
+    ],
+    "source": "Fiche candidat S24 · Workflow V1"
+  },
+  {
+    "titre": "Appliquer le cycle au périmètre retenu",
+    "phase": "Workflow V1",
+    "temps": "19–25 min",
+    "intro": "Huit étapes relient l’action à la preuve",
+    "affiche": null,
+    "points": [
+      [
+        "Préparer",
+        "Cadrer, lire, planifier"
+      ],
+      [
+        "Exécuter",
+        "Produire, tester, versionner"
+      ],
+      [
+        "Transmettre",
+        "Documenter, prouver puis soumettre au pilote"
+      ]
+    ],
+    "action": "Identifiez le retour vers la correction si un test échoue.",
+    "notes": [
+      "Mettre en parallèle ce socle avec le cycle S23 et les seuils de décision avant les actions distantes.",
+      "Faire expliciter les étapes adaptées au projet de chaque candidat."
+    ],
+    "source": "Atelier interactif Module 06 · Workflow en huit étapes"
+  },
+  {
+    "titre": "Reprendre la copie fictive de S23",
+    "phase": "Pratique",
+    "temps": "25–29 min",
+    "intro": "S23 a clarifié l’ouverture du mini-site dans son README",
+    "affiche": null,
+    "points": [
+      [
+        "Point de départ",
+        "Le README explique où trouver index.html"
+      ],
+      [
+        "Nouveau changement",
+        "Le cas S24 part d’un lien relatif erroné vers un guide"
+      ],
+      [
+        "Périmètre",
+        "La reprise et l’essai se déroulent dans un nouveau dépôt fictif"
+      ]
+    ],
+    "action": "Comparez la trace héritée et le défaut ajouté pour l’exercice.",
+    "notes": [
+      "Le README du dépôt S23 documente un rejeu dépendant de l’atelier parent. Le script S24 est autonome avec Node.js et Git.",
+      "Les archives S22 gardent le statut d’archives dans le dépôt S23."
+    ],
+    "source": "Dépôt GitHub de démonstration S23 · README et README-S23"
+  },
+  {
+    "titre": "Reproduire le défaut",
+    "phase": "Pratique",
+    "temps": "29–34 min",
+    "intro": "Le test initial repère un lien absent",
+    "affiche": null,
+    "points": [
+      [
+        "Attendu",
+        "Toutes les destinations internes existent"
+      ],
+      [
+        "Observé",
+        "guide-demarrage.html est absent à la racine"
+      ],
+      [
+        "Résultat",
+        "ÉCHEC · un lien local en échec dans la copie fictive"
+      ]
+    ],
+    "action": "Gardez la sortie du test initial.",
+    "notes": [
+      "Afficher la sortie réelle avec code de retour 1.",
+      "Demander si l’échec attendu rend le test inutile. Il montre au contraire que le test détecte le défaut."
+    ],
+    "source": "Journal S24 · Test initial"
+  },
+  {
+    "titre": "Corriger le lien dans le fichier autorisé",
+    "phase": "Pratique",
+    "temps": "34–39 min",
+    "intro": "La cible existe dans le sous-dossier guides",
+    "affiche": null,
+    "points": [
+      [
+        "Avant",
+        "guide-demarrage.html"
+      ],
+      [
+        "Après",
+        "guides/demarrage.html"
+      ],
+      [
+        "Effet attendu",
+        "Le fichier de départ retrouve le guide"
+      ]
+    ],
+    "action": "Comparez les deux chemins avant de relancer le même contrôle.",
+    "notes": [
+      "Faire ouvrir l’arborescence pour distinguer le chemin relatif du chemin absolu.",
+      "Montrer le diff du fichier et retrouver la ligne qui explique le changement."
+    ],
+    "source": "Journal S24 · Correction observée"
+  },
+  {
+    "titre": "Relancer le même contrôle",
+    "phase": "Pratique",
+    "temps": "39–44 min",
+    "intro": "Le contrôle porte sur les deux pages et leurs ressources",
+    "affiche": null,
+    "points": [
+      [
+        "Lien du guide",
+        "Le chemin relatif correspondant est accessible"
+      ],
+      [
+        "Retour et styles",
+        "Les autres cibles locales restent accessibles"
+      ],
+      [
+        "Résultat",
+        "RÉUSSI · zéro lien local en échec"
+      ]
+    ],
+    "action": "Notez le résultat et ce que ce test couvre.",
+    "notes": [
+      "Les vérifications de liens du script utilisent les fichiers locaux. Demander un essai navigateur pour le rendu et la navigation.",
+      "Ouvrir le mini-site corrigé fourni et cliquer vers le guide puis revenir."
+    ],
+    "source": "Journal S24 · Test après correction"
+  },
+  {
+    "titre": "Contrôler la sélection avant le commit",
+    "phase": "Pratique",
+    "temps": "44–49 min",
+    "intro": "La revue porte sur tout le contenu préparé",
+    "affiche": null,
+    "points": [
+      [
+        "Sélection",
+        "git add -- index.html"
+      ],
+      [
+        "Chemins indexés",
+        "git diff --cached --name-only"
+      ],
+      [
+        "Contenu indexé",
+        "git diff --cached"
+      ]
+    ],
+    "action": "Vérifiez le fichier et la ligne qui seraient enregistrés.",
+    "notes": [
+      "Si un autre fichier apparaît dans l’index d’une copie réelle, arrêter et faire préciser la décision sur ce contenu.",
+      "Vérifier le fichier autorisé, la règle d’exclusion et l’absence de valeurs privées dans les traces."
+    ],
+    "source": "Guide Git de référence · États et index"
+  },
+  {
+    "titre": "Lire le commit et l’état final",
+    "phase": "Pratique",
+    "temps": "49–55 min",
+    "intro": "Le commit fictif enregistre uniquement index.html",
+    "affiche": null,
+    "points": [
+      [
+        "Message",
+        "Corriger le lien du guide de démarrage"
+      ],
+      [
+        "Trace",
+        "Identifiant, historique et fichier inclus"
+      ],
+      [
+        "Distant",
+        "NON RÉALISÉ dans l’exemple exécuté"
+      ]
+    ],
+    "action": "Montrez la preuve locale et expliquez sa portée.",
+    "notes": [
+      "Utiliser l’identifiant visible dans le journal. Un nouveau rejeu produit un nouvel identifiant.",
+      "Vérifier le statut final et rappeler que le pilote valide le travail pédagogique."
+    ],
+    "source": "Journal S24 · Commit et statut"
+  },
+  {
+    "titre": "Rédiger le README à partir des faits",
+    "phase": "Documentation",
+    "temps": "55–62 min",
+    "intro": "Personne ne doit deviner comment ouvrir et contrôler le projet",
+    "affiche": null,
+    "points": [
+      [
+        "Identifier",
+        "Objectif, public, livrable et structure réelle"
+      ],
+      [
+        "Reproduire",
+        "Prérequis, lancement et tests effectivement vérifiés"
+      ],
+      [
+        "Situer",
+        "État Git, données protégées, limites et suite"
+      ]
+    ],
+    "action": "Écrivez une procédure qu’un binôme peut suivre.",
+    "notes": [
+      "Demander de copier les chemins depuis le projet observé.",
+      "Si une commande ou une fonctionnalité reste incertaine, utiliser À CONFIRMER."
+    ],
+    "source": "Support formateur S24 · Contenu minimal du README"
+  },
+  {
+    "titre": "Faire suivre le README à un binôme",
+    "phase": "Documentation",
+    "temps": "62–75 min",
+    "intro": "Cherchez les écarts entre la consigne et ce que l’autre personne arrive à faire",
+    "affiche": null,
+    "points": [
+      [
+        "Essai",
+        "La personne ouvre le projet en suivant le texte"
+      ],
+      [
+        "Observation",
+        "Elle relève le premier obstacle concret"
+      ],
+      [
+        "Correction",
+        "Vous rendez la consigne plus précise et la faites relire"
+      ]
+    ],
+    "action": "Documentez l’anomalie et le résultat du second essai.",
+    "notes": [
+      "Proposer dix minutes de test croisé. L’auteur observe, le lecteur pratique.",
+      "Si aucun binôme n’est disponible, marquer le test croisé NON TESTÉ."
+    ],
+    "source": "Support formateur S24 · Démonstration de contrôle"
+  },
+  {
+    "titre": "Comparer attendu, observé et statut",
+    "phase": "Contrôle",
+    "temps": "75–80 min",
+    "intro": "Chaque résultat s’appuie sur une exécution identifiable",
+    "affiche": null,
+    "points": [
+      [
+        "Attendu",
+        "Le guide s’ouvre depuis index.html"
+      ],
+      [
+        "Observé",
+        "Un chemin absent avant, puis zéro lien en échec après"
+      ],
+      [
+        "Statut",
+        "ÉCHEC, RÉUSSI ou NON TESTÉ selon la trace"
+      ]
+    ],
+    "action": "Inscrivez ce qui reste à vérifier.",
+    "notes": [
+      "Un test automatique de fichiers et un parcours utilisateur apportent deux informations différentes.",
+      "Si le test a échoué, relever la cause et la correction avant tout bilan."
+    ],
+    "source": "Modèle de preuve S24 · Tests"
+  },
+  {
+    "titre": "Assembler la matrice des preuves",
+    "phase": "Contrôle",
+    "temps": "80–85 min",
+    "intro": "La preuve globale met les quatre étapes en relation",
+    "affiche": null,
+    "points": [
+      [
+        "S21 et S22",
+        "Repérer l’organisation et l’action contrôlée"
+      ],
+      [
+        "S23",
+        "Citer le commit ou la trace étudiée"
+      ],
+      [
+        "S24",
+        "Relier workflow, test, README et progression"
+      ]
+    ],
+    "action": "Renseignez une référence et un résultat par séance.",
+    "notes": [
+      "Faire identifier la pièce qui convaincra le mieux un lecteur extérieur.",
+      "Laisser une ligne à compléter si l’une des pièces manque."
+    ],
+    "source": "Modèle de preuve globale du Module 06"
+  },
+  {
+    "titre": "Relire les pièces avec la grille qualitative",
+    "phase": "Contrôle",
+    "temps": "85–90 min",
+    "intro": "Les critères portent sur des faits et des documents",
+    "affiche": null,
+    "points": [
+      [
+        "Critères",
+        "Périmètre, test, contrôle Git, README et preuves"
+      ],
+      [
+        "Relecture",
+        "À reprendre, en progression ou maîtrisé selon les éléments"
+      ],
+      [
+        "Décision",
+        "Le pilote attribue le statut de validation"
+      ]
+    ],
+    "action": "Exportez votre travail puis gardez la sauvegarde JSON.",
+    "notes": [
+      "Refaire un contrôle qui reste bloquant avant la remise. Le résultat du quiz oriente la révision.",
+      "Le socle se termine ici. La relecture et l’oral peuvent continuer dans le temps facultatif."
+    ],
+    "source": "Grille qualitative S24 · Décision humaine"
+  },
+  {
+    "titre": "Préparer la vérification d’une publication",
+    "phase": "Approfondissement",
+    "temps": "90–95 min",
+    "intro": "Pour un projet statique applicable, la publication se décide séparément",
+    "affiche": null,
+    "points": [
+      [
+        "Vérification locale",
+        "Compiler et ouvrir le résultat sous un sous-chemin"
+      ],
+      [
+        "Après autorisation",
+        "Contrôler la source déployée, les liens et le statut public"
+      ],
+      [
+        "Preuve",
+        "Conserver uniquement l’adresse réellement ouverte et vérifiée"
+      ]
+    ],
+    "action": "Indiquez le statut exact de votre projet.",
+    "notes": [
+      "Vérifier avant toute action la visibilité, le dépôt et les données. Ouvrir le guide PDF aux chapitres Pages.",
+      "Pour les projets non publiés, consigner NON RÉALISÉ ou NON APPLICABLE selon le contexte."
+    ],
+    "source": "Guide Git · GitHub Pages et support formateur S24"
+  },
+  {
+    "titre": "Rendre un projet réutilisable",
+    "phase": "Approfondissement",
+    "temps": "95–100 min",
+    "intro": "Le dépôt de démonstration S23 documente ses dépendances de reprise",
+    "affiche": null,
+    "points": [
+      [
+        "Point d’entrée",
+        "Dites quel dossier ouvrir"
+      ],
+      [
+        "Prérequis",
+        "Citez les outils, les ressources et les chemins à retrouver"
+      ],
+      [
+        "Contrôle",
+        "Vérifiez la reprise depuis une archive extraite ailleurs"
+      ]
+    ],
+    "action": "Demandez à un lecteur de retrouver le premier pas.",
+    "notes": [
+      "Comparer le README de démonstration S23 lu sur GitHub et la notice de rejeu du pack S24.",
+      "Distinguer un dépôt synchronisé et une sortie statique distribuable."
+    ],
+    "source": "Dépôt GitHub de démonstration S23 · README"
+  },
+  {
+    "titre": "Choisir l’amélioration du workflow V2",
+    "phase": "Approfondissement",
+    "temps": "100–105 min",
+    "intro": "Une correction précise vaut une étape ajoutée sans raison",
+    "affiche": null,
+    "points": [
+      [
+        "Étape utile",
+        "Conserver le test initial dans la preuve"
+      ],
+      [
+        "Étape à clarifier",
+        "Noter l’écart et le contrôle à refaire"
+      ],
+      [
+        "Nouvelle version",
+        "Reporter le changement dans le workflow"
+      ]
+    ],
+    "action": "Choisissez une seule amélioration justifiée par l’essai.",
+    "notes": [
+      "Demander si quelqu’un reproduirait le contrôle sans votre aide.",
+      "Faire comparer la démarche prévue et la démarche réellement suivie."
+    ],
+    "source": "Fiche candidat S24 · Résultat du test"
+  },
+  {
+    "titre": "Présenter votre progression en trois minutes",
+    "phase": "Oral",
+    "temps": "105–115 min",
+    "intro": "Partez du projet et terminez par une preuve consultable",
+    "affiche": null,
+    "points": [
+      [
+        "0:00–1:10",
+        "Projet et organisation de départ"
+      ],
+      [
+        "1:10–2:30",
+        "Historique, workflow, erreur et correction"
+      ],
+      [
+        "2:30–3:00",
+        "Preuve la plus solide et prochaine action"
+      ]
+    ],
+    "action": "Montrez une pièce réelle pendant votre explication.",
+    "notes": [
+      "Utiliser le chronomètre du Portfolio et la trame orale du kit.",
+      "Faire répondre à une question du binôme après la présentation."
+    ],
+    "source": "Trame de présentation orale S24"
+  },
+  {
+    "titre": "Sélectionner les traces pour le Module 07",
+    "phase": "Relais",
+    "temps": "115–120 min",
+    "intro": "Le portfolio raconte une progression vérifiable",
+    "affiche": null,
+    "points": [
+      [
+        "Choisir",
+        "Deux pièces qui montrent une décision et un résultat"
+      ],
+      [
+        "Relier",
+        "État initial, action, contrôle et correction"
+      ],
+      [
+        "Préparer",
+        "Une prochaine action datée ou un objectif concret"
+      ]
+    ],
+    "action": "Terminez par le point qui reste à renforcer.",
+    "notes": [
+      "Inviter à exporter les pièces, remettre une référence précise et garder le JSON séparément.",
+      "Confirmer le statut pédagogique effectif avec le pilote."
+    ],
+    "source": "Support formateur S24 · Liaison Module 07"
+  }
+]
